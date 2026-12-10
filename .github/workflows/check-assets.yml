@@ -1,0 +1,29 @@
+name: Vérifications des ressources
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            node scripts/check-assets.mjs --base "origin/${{ github.base_ref }}"
+          elif [ -n "${{ github.event.before }}" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
+            node scripts/check-assets.mjs --base "${{ github.event.before }}"
+          else
+            node scripts/check-assets.mjs
+          fi
+      - run: npm test

@@ -1,0 +1,53 @@
+{
+  "dataset": "echantillon-cours-8-compteurs",
+  "period": "2025-08",
+  "rowCount": 5952,
+  "counterCount": 8,
+  "totalPassages": 603266,
+  "peakHour": {
+    "hour": 17,
+    "total": 65331
+  },
+  "counters": [
+    {
+      "id": "100003032",
+      "name": "Berri1",
+      "totalPassages": 178119
+    },
+    {
+      "id": "300014995",
+      "name": "REV St-Denis/Duluth dir nord",
+      "totalPassages": 158757
+    },
+    {
+      "id": "100017441",
+      "name": "University / Milton",
+      "totalPassages": 98453
+    },
+    {
+      "id": "300020478",
+      "name": "Eco-Display - Maisonneuve and Greene",
+      "totalPassages": 74954
+    },
+    {
+      "id": "100041114",
+      "name": "Eco-Display Parc Stanley",
+      "totalPassages": 44690
+    },
+    {
+      "id": "300041662",
+      "name": "Rue Verdun côté Nord",
+      "totalPassages": 19910
+    },
+    {
+      "id": "300021685",
+      "name": "A25/Gouin",
+      "totalPassages": 14769
+    },
+    {
+      "id": "100054073",
+      "name": "16e Avenue / Bélanger",
+      "totalPassages": 13614
+    }
+  ]
+}
