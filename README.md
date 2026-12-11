@@ -19,10 +19,14 @@ Ce dépôt est l'unique source publique des images et jeux de données chargés 
 | `images/01/css-box-model-v1.png` | `https://raw.githubusercontent.com/ets-gti525/gti525-assets/main/images/01/css-box-model-v1.png` | Modèle de boîte CSS (`content`, `padding`, `border`, `margin`) | 01 |
 | `images/01/vertical-menu-target-v1.png` | `https://raw.githubusercontent.com/ets-gti525/gti525-assets/main/images/01/vertical-menu-target-v1.png` | Aperçu cible du menu vertical (activité 2.3) | 01 |
 | `images/01/webkit-rendering-flow-v1.png` | `https://raw.githubusercontent.com/ets-gti525/gti525-assets/main/images/01/webkit-rendering-flow-v1.png` | Processus de rendu du navigateur WebKit | 01 |
+| `images/01/doggie-v1.svg` | `https://raw.githubusercontent.com/ets-gti525/gti525-assets/main/images/01/doggie-v1.svg` | Illustration d'un chien en promenade (Open Doodles, CC0) | 01 |
+| `images/01/reading-v1.svg` | `https://raw.githubusercontent.com/ets-gti525/gti525-assets/main/images/01/reading-v1.svg` | Illustration d'une personne lisant un livre (Open Doodles, CC0) | 01 |
 | `images/02/for-loop-diagram-v1.jpg` | `https://raw.githubusercontent.com/ets-gti525/gti525-assets/main/images/02/for-loop-diagram-v1.jpg` | Diagramme de flux d'une boucle `for` | 02 |
 | `images/05/spa-fetch-flow-v1.png` | `https://raw.githubusercontent.com/ets-gti525/gti525-assets/main/images/05/spa-fetch-flow-v1.png` | Flux d'une application monopage (chargements et mises à jour JSON) | 05 |
 | `images/06/call-stack-diagram-v1.png` | `https://raw.githubusercontent.com/ets-gti525/gti525-assets/main/images/06/call-stack-diagram-v1.png` | Schéma d'évolution de la pile d'appels (*call stack*) | 06 |
 | `images/06/event-loop-v1.png` | `https://raw.githubusercontent.com/ets-gti525/gti525-assets/main/images/06/event-loop-v1.png` | Fonctionnement de la boucle d'événements (*event loop*) | 06 |
+
+Les illustrations `images/01/doggie-v1.svg` (*Doggie*) et `images/01/reading-v1.svg` (*Reading*) proviennent de [Open Doodles](https://www.opendoodles.com/) (Pablo Stanley) sous licence **CC0** (domaine public, crédit facultatif).
 
 ## Jeux de données ouverts (`data/`)
 
